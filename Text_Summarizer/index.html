@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Summarizer</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: rgb(27, 26, 26);
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+            background: rgb(39, 38, 38);
+            border-radius: 10px;
+            box-shadow: 0 4px 6px black;
+        }
+
+        h1{ 
+            text-align: center;
+            color: whitesmoke;
+        }
+
+        h3{ 
+            text-align: center;
+            margin-top: -20px;
+            margin-bottom: 40px;
+        }
+
+        form{ 
+            display: flex; 
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        textarea{ 
+            height: 150px;
+            padding: 10px; 
+            border: 1px solid #3b3b3b;
+            background-color: #3b3b3b;
+        }
+
+        button{ 
+            background-color: rgb(51, 51, 51);
+            color: white;
+            border: 10px;
+            padding: 10px 15px; 
+            font-size: 16px; 
+            cursor: pointer; 
+            border-radius: 5px;
+        }
+
+        button:hover{ 
+            background-color: #8a8a8a;
+        }
+
+        .summary-output{
+            margin-top: 20px; 
+            background: #292828; 
+            padding: 15px; 
+            border-radius: 5px;
+            border: 1px solid black;
+        }
+
+        #summary-heading{ 
+            margin-top: 0px;
+            margin-bottom: 0px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Text Summarizer</h1>
+        <h3>Using Google's T5-Small (HuggingFace)</h3>
+        <p>Write or paste below your content</p>
+
+        <form id="Summarization-form">
+            <textarea id="Dialogue-input" placeholder="Enter" required></textarea>
+            <button type="submit">Summarize</button>
+        </form>
+
+        <div class="summary-output">
+            <h3 id="summary-heading">Summary</h3>
+            <p id="summay-text"></p>
+        </div>
+    </div>
+</body>
+</html>
